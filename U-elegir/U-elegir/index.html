@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#ffffff">
+<title>U-elegir</title>
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="heideLand.css">
+</head>
+<body>
+<header>
+  <h1 id="blume">U-elegir</h1>
+  <button id="lichtKnopf" type="button"></button>
+</header>
+<main>
+  <section id="start">
+    <form id="suchForm">
+      <input id="suchFeld" type="text" data-p="suchPlatz" autocomplete="off" enterkeyhint="search">
+      <select id="artWahl">
+        <option value="video" data-t="video"></option>
+        <option value="channel" data-t="channel"></option>
+        <option value="playlist" data-t="playlist"></option>
+      </select>
+      <button data-t="suchen"></button>
+    </form>
+    <p id="meldung" role="status"></p>
+    <ul id="trefferListe"></ul>
+  </section>
+  <section id="spieler" hidden>
+    <div class="rahmen"><div id="ytPlatz"></div></div>
+    <button id="nochmal" type="button" data-t="nochmal" hidden></button>
+    <div class="rand">
+      <h2 id="videoTitel"></h2>
+      <p id="kanalName"></p>
+      <p id="absichtZeile"></p>
+      <div class="knoepfe">
+        <button id="sperrKnopf" type="button"></button>
+        <button id="weissKnopf" type="button"></button>
+        <button id="quellKnopf" type="button"></button>
+        <select id="sitzungWahl">
+          <option value="0" data-t="sitzung0"></option>
+          <option value="15" data-t="sitzung15"></option>
+          <option value="30" data-t="sitzung30"></option>
+          <option value="60" data-t="sitzung60"></option>
+        </select>
+      </div>
+      <textarea id="notizFeld" data-p="notizPlatz"></textarea>
+      <ul id="untenListe"></ul>
+    </div>
+  </section>
+  <section id="verlauf" hidden>
+    <h2 data-t="verlaufTitel"></h2>
+    <p id="verlaufLeer" data-t="verlaufLeer"></p>
+    <ul id="verlaufListe"></ul>
+    <button id="verlaufLeeren" type="button" data-t="verlaufLeeren"></button>
+  </section>
+  <section id="einstellungen" hidden>
+    <h2 data-t="schluesselTitel"></h2>
+    <form id="schluesselForm">
+      <input id="schluesselFeld" type="password" data-p="schluesselPlatz" autocomplete="off">
+      <button data-t="speichern"></button>
+    </form>
+    <p id="schluesselInfo" role="status"></p>
+    <h2 data-t="optionenTitel"></h2>
+    <div id="optionen"></div>
+    <h2 data-t="aussehenTitel"></h2>
+    <div id="aussehen"></div>
+    <label class="zeile"><span data-t="farbGrund"></span><input type="color" data-farbe="grund"></label>
+    <label class="zeile"><span data-t="farbChip"></span><input type="color" data-farbe="chip"></label>
+    <label class="zeile"><span data-t="farbSchrift"></span><input type="color" data-farbe="schrift"></label>
+    <div class="knoepfe"><button id="farbZurueck" type="button" data-t="farbZurueck"></button></div>
+    <label class="zeile"><span data-t="bildWahl"></span><input id="bildFeld" type="file" accept="image/*"></label>
+    <div class="knoepfe"><button id="bildWeg" type="button" data-t="bildWeg"></button></div>
+    <h2 data-t="sicherungTitel"></h2>
+    <div class="knoepfe"><button id="exportKnopf" type="button" data-t="exportieren"></button></div>
+    <label class="zeile"><span data-t="importieren"></span><input id="importFeld" type="file" accept="application/json"></label>
+    <p id="aussehenInfo" role="status"></p>
+    <h2 data-t="quellTitel"></h2>
+    <form id="wortForm">
+      <input id="wortFeld" type="text" data-p="wortPlatz" autocomplete="off">
+      <button data-t="dazu"></button>
+    </form>
+    <form id="kanalForm">
+      <input id="kanalFeld" type="text" data-p="kanalPlatz" autocomplete="off" dir="ltr">
+      <button data-t="dazu"></button>
+    </form>
+    <p id="quellInfo" role="status"></p>
+    <div id="listen"></div>
+  </section>
+</main>
+<nav>
+  <button type="button" data-seite="start" data-symbol="⌂" data-t="navStart"></button>
+  <button type="button" data-seite="verlauf" data-symbol="◷" data-t="navVerlauf"></button>
+  <button type="button" data-seite="einstellungen" data-symbol="⚙" data-t="navEinstellungen"></button>
+</nav>
+<dialog id="absichtFenster">
+  <form method="dialog">
+    <h2 data-t="fensterTitel"></h2>
+    <input id="absichtFeld" type="text" autocomplete="off">
+    <button value="ok" data-t="los"></button>
+    <button value="skip" data-t="ueberspringen"></button>
+  </form>
+</dialog>
+<script src="treueSpeicher.js"></script>
+<script src="erikaConfig.js"></script>
+<script src="sprachSchatz.js"></script>
+<script src="herzListe.js"></script>
+<script src="bildTruhe.js"></script>
+<script src="farbGarten.js"></script>
+<script src="morgenLicht.js"></script>
+<script src="honigFilter.js"></script>
+<script src="pfadFinder.js"></script>
+<script src="nektarSammler.js"></script>
+<script src="schwarmFetch.js"></script>
+<script src="bluetenBuch.js"></script>
+<script src="stilleModus.js"></script>
+<script src="taktTimer.js"></script>
+<script src="koffer.js"></script>
+<script src="klangSpieler.js"></script>
+<script src="bieneSuche.js"></script>
+<script src="kleineBlume.js"></script>
+<script src="heimatBasis.js"></script>
+</body>
+</html>
